@@ -1,7 +1,7 @@
 ## LOOK & FEEL
 ***
 
-Hem escollit aquesta paleta de colors perquè al ser una pàgina web d'un joc pensem que ha de ser agradable a primera vista, i aquests colors ens transmet tranquil·litat i ordenat.
+Hem escollit aquesta paleta de colors perquè al ser una pàgina web d'un joc pensem que ha de ser agradable a primera vista, i aquests colors ens transmet tranquil·litat i ordenació.
 
 ![image](https://user-images.githubusercontent.com/77338435/195873018-cc090052-6550-495a-b4d7-71a6b22a367a.png)
 

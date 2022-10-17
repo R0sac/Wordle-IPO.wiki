@@ -7,7 +7,7 @@ Hem escollit aquesta paleta de colors perquè al ser una pàgina web d'un joc pe
 
 #683611 - #96581C - #D2973E - #EEC76F - #F6E8B8
 
-![image](https://user-images.githubusercontent.com/77338435/196212181-674f0513-42eb-4d22-90bf-2468764cbb6a.png) 
+![image](https://user-images.githubusercontent.com/77338435/196212441-de53f97f-108a-467c-8108-28b02c0d8dc6.png)
 ![image](https://user-images.githubusercontent.com/77338435/196212264-c7259a81-c1ec-4514-8948-df1169fba88a.png)
 ![image](https://user-images.githubusercontent.com/77338435/196212333-c1a30798-6f10-42a4-842f-a019141ff91c.png)
 

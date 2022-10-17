@@ -7,4 +7,8 @@ Hem escollit aquesta paleta de colors perquè al ser una pàgina web d'un joc pe
 
 #683611 - #96581C - #D2973E - #EEC76F - #F6E8B8
 
+![image](https://user-images.githubusercontent.com/77338435/196211899-b8f5b8ea-6525-4d31-8b1a-a5e130f22244.png)
+
+#43A047 - #E4A81D - #757575
+
 Creiem que es la millor combinació de colors ja que al ser un joc de pensar i fer servir la intel·ligència, no t'has de distreure. Els que hem escollit no son res cridaners ni et distreuen.

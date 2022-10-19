@@ -1,1 +1,1 @@
-Welcome to the Wordle-IPO wiki!
+Welcome to the Wordle-IPO Wiki!

@@ -1,3 +1,4 @@
+## Colors de la pàgina
 S'ha escollit aquesta paleta de colors amb la intenció que sigui agradable a la vista, i a més transmetre ordre i tranquil·litat.
 
 ![image](https://user-images.githubusercontent.com/77338435/195873018-cc090052-6550-495a-b4d7-71a6b22a367a.png)
@@ -10,6 +11,7 @@ Aquesta elecció pretén ser la millor combinació de colors per a un joc de pen
 ![image](https://user-images.githubusercontent.com/77338435/196212264-c7259a81-c1ec-4514-8948-df1169fba88a.png)
 ![image](https://user-images.githubusercontent.com/77338435/196212333-c1a30798-6f10-42a4-842f-a019141ff91c.png)
 
+## Indicadors d'encert
 #43A047 - #E4A81D - #757575
 
 Aquests són els colors emprats per indicar a l'usuari el grau d'encert que ha tingut amb cada lletra introduïda durant la partida.

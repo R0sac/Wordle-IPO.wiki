@@ -5,7 +5,7 @@ S'ha escollit aquesta paleta de colors amb la intenció que sigui agradable a la
 
 #683611 - #96581C - #D2973E - #EEC76F - #F6E8B8
 
-Aquesta elecció pretén ser la millor combinació de colors per a un joc de pensar i fer servir la intel·ligència, així com per tractar de disminuir al màxim les distraccions.
+Aquesta elecció pretén ser la millor combinació de colors per a un joc de pensar i de fer servir la intel·ligència, així com per tractar de disminuir al màxim les distraccions.
 
 ## Indicadors d'encert
 Aquests són els colors emprats per indicar a l'usuari el grau d'encert que ha tingut amb cada lletra introduïda durant la partida.

@@ -12,4 +12,4 @@ Aquesta elecció pretén ser la millor combinació de colors per a un joc de pen
 
 #43A047 - #E4A81D - #757575
 
-I aquests són els colors emprats per indicar a l'usuari el grau d'encert que ha tingut amb cada lletra introduïda durant la partida.
+Aquests són els colors emprats per indicar a l'usuari el grau d'encert que ha tingut amb cada lletra introduïda durant la partida.

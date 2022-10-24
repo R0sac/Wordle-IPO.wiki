@@ -11,12 +11,12 @@ Quan l'usuari **encerta** la paraula, rep la **puntuació màxima** de la fila o
 
 Si l'usuari **no encerta** la paraula, rep **punts de les lletres** introduïdes:
 
-> - Cada lletra **encertada en la seva posició** aporta la puntuació obtinguda d'aquesta fórmula:
+> Cada lletra **encertada en la seva posició** aporta la puntuació obtinguda d'aquesta fórmula:
 
 > _**(puntuacioTotalFila/2)/numeroCasellesFila**_
 
-> - Cada lletra **encertada fora de la seva posició** aporta la puntuació obtinguda d'aquesta fórmula:
+> Cada lletra **encertada fora de la seva posició** aporta la puntuació obtinguda d'aquesta fórmula:
 
 > _**(puntuacioTotalFila/2)/(numeroCasellesFila*2)**_
 
-> - Cada lletra **no existent** en la paraula a encertar proporciona **0 punts**.
+> Cada lletra **no existent** en la paraula a encertar proporciona **0 punts**.

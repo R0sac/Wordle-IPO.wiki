@@ -8,6 +8,7 @@ El joc consta de 6 files de caselles, és a dir, 6 oportunitats que es dona a l'
 * 6a fila: **20 punts**
 
 Quan l'usuari encerta la paraula aconsegueix la puntuació màxima de la fila on l'ha encertat.
+
 Mentre l'usuari no encerti la paraula, aquest va revent punts en funció de les lletres que va encertant:
 
 Cada lletra encertada en la seva posicició aporta la puntuació obtinguda d'aquesta fórmula:

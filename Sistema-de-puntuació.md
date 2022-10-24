@@ -1,0 +1,21 @@
+El joc consta de 6 files de caselles, és a dir, 6 oportunitats que es dona a l'usuari per encertar la paraula. Cadascuna d'aquestes files té una puntuació màxima:
+
+* 1a fila: **120 punts**
+* 2a fila: **100 punts**
+* 3a fila: **80 punts**
+* 4a fila: **60 punts**
+* 5a fila: **40 punts**
+* 6a fila: **20 punts**
+
+Quan l'usuari encerta la paraula aconsegueix la puntuació màxima de la fila on l'ha encertat.
+Mentre l'usuari no encerti la paraula, aquest va revent punts en funció de les lletres que va encertant:
+
+Cada lletra encertada en la seva posicició aporta la puntuació obtinguda d'aquesta fórmula:
+
+_**(puntuacioTotalFila/2)/numeroCasellesFila**_
+
+Cada lletra encertada fora de la seva posicio aporta la puntuació obtinguda d'aquesta fórmula:
+
+_**(puntuacioTotalFila/2)/(numeroCasellesFila*2)**_
+
+Cada lletra no existent en la paraula a encertar proporciona 0 punts.

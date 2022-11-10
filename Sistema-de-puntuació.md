@@ -23,11 +23,11 @@ Si l'usuari **no encerta** la paraula, rep **punts de les lletres** introduïdes
 
 El joc, a més, conté un cronòmetre amb la següent distribució de punts:
 
-* Entre 0 y 1 minut: **50 punts**
-* Entre 1 y 2 minuts: **40 punts**
-* Entre 2 y 3 minuts: **30 punts**
-* Entre 3 y 4 minuts: **20 punts**
-* Entre 4 y 5 minuts: **10 punts**
+* Entre 0 i 1 minut: **50 punts**
+* Entre 1 i 2 minuts: **40 punts**
+* Entre 2 i 3 minuts: **30 punts**
+* Entre 3 i 4 minuts: **20 punts**
+* Entre 4 i 5 minuts: **10 punts**
 * Més de 5 minuts: **0 punts**
 
 Aquests punts en funció del temps es sumen a la puntuació inicial obtinguda.  

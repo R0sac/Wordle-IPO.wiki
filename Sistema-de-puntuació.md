@@ -21,12 +21,12 @@ Si l'usuari **no encerta** la paraula, rep **punts de les lletres** introduïdes
 
 * Cada lletra **no existent** en la paraula a encertar proporciona **0 punts**.
 
-* El joc conte un cronòmetre amb la següent distribució de punts:
+* El joc conté un cronòmetre amb la següent distribució de punts:
 
 * Entre 0 y 1 minut: **50 punts**
-* Entre 1 y 2 minut: **40 punts**
-* Entre 2 y 3 minut: **30 punts**
-* Entre 3 y 4 minut: **20 punts**
-* Entre 4 y 5 minut: **10 punts**
+* Entre 1 y 2 minuts: **40 punts**
+* Entre 2 y 3 minuts: **30 punts**
+* Entre 3 y 4 minuts: **20 punts**
+* Entre 4 y 5 minuts: **10 punts**
 
-* Més de cinc minuts son cero puts 
+* Més de cinc minuts són cero punts 

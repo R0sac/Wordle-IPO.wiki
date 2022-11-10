@@ -21,7 +21,7 @@ Si l'usuari **no encerta** la paraula, rep **punts de les lletres** introduïdes
 
 * Cada lletra **no existent** en la paraula a encertar proporciona **0 punts**.
 
-El joc conté un cronòmetre amb la següent distribució de punts:
+El joc, a més, conté un cronòmetre amb la següent distribució de punts:
 
 * Entre 0 y 1 minut: **50 punts**
 * Entre 1 y 2 minuts: **40 punts**

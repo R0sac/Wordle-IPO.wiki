@@ -28,5 +28,6 @@ El joc conté un cronòmetre amb la següent distribució de punts:
 * Entre 2 y 3 minuts: **30 punts**
 * Entre 3 y 4 minuts: **20 punts**
 * Entre 4 y 5 minuts: **10 punts**
+* Més de cinc minuts són cero punts
 
-* Més de cinc minuts són cero punts 
+Aquests punts en funció del temps es sumen a la puntuació inicial obtinguda.  
